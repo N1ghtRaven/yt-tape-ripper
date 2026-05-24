@@ -1,0 +1,16 @@
+[project]
+name = "yt-tape-ripper"
+version = "0.1.0"
+description = "CLI that saves YouTube mixtapes and albums locally as MP3 track segments."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+yt-tape-ripper = "yt_tape_ripper.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
